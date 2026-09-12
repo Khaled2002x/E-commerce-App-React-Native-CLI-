@@ -16,9 +16,10 @@ export const style = StyleSheet.create({
     borderColor: colors.darkGray,
     backgroundColor: colors.inputBgcolor,
     borderRadius: 10,
-    padding: 36,
+    paddingHorizontal: 36,
     height: 55,
     borderWidth: 1,
+    color: colors.darkGray,
   },
   userIcon: {
     position: 'absolute',
@@ -43,10 +44,27 @@ export const style = StyleSheet.create({
     borderWidth: 1,
     borderColor: colors.darkGray,
     borderRadius: 10,
-    padding: 36,
+    paddingHorizontal: 36,
   },
   passIcon: {
     position: 'absolute',
     left: 10,
+  },
+  eye: {
+    position: 'absolute',
+    right: 10,
+  },
+  supmit: {
+    backgroundColor: colors.offRed,
+    color: 'white',
+    paddingHorizontal: 21,
+    paddingVertical: 15,
+    borderRadius: 10,
+    alignItems: 'center',
+    marginTop: 20,
+  },
+  submitText: {
+    color: 'white',
+    fontSize: 16,
   },
 });

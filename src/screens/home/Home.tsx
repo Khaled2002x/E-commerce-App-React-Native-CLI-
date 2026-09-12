@@ -6,10 +6,10 @@ import { RootState } from '../../Redux/store';
 
 export default function Home() {
   const Insents = useSafeAreaInsets();
-  const token = useSelector((state: RootState) => state.auth.token);
+  const { userName } = useSelector((state: RootState) => state.auth);
   return (
     <View style={{ paddingTop: Insents.top, paddingBottom: Insents.bottom }}>
-      <Text>{token}</Text>
+      <Text>{userName}</Text>
     </View>
   );
 }

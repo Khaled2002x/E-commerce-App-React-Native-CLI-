@@ -1,10 +1,9 @@
 import axios from 'axios';
-import { useDispatch, useSelector } from 'react-redux';
-import { RootState, store } from '../Redux/store';
+import { store } from '../Redux/store';
 import { logout, SetToken } from '../Redux/Slices/authSlice';
 
 export const AxiosInstance = axios.create({
-  baseURL: 'https://ecommerce.routemisr.com/api/',
+  baseURL: 'https://ecommerce.routemisr.com/api',
   timeout: 6000,
   headers: {
     'Content-Type': 'application/json',
@@ -27,7 +26,7 @@ AxiosInstance.interceptors.response.use(
   response => {
     const dispatch = store?.dispatch;
     if (response?.data?.token) {
-      dispatch(SetToken(response.data.token));
+      dispatch(SetToken(response.data));
     }
     return response;
   },
